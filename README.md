@@ -1,5 +1,11 @@
 # WebPhreak
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="assets/cdl/cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 **WebPhreak** is a free, mobile-friendly, browser-based archive of historical telephone, signalling, radio, data-cassette and test tones. You can play every tone, read where and how it was used, see the evidence behind its frequencies and timing, and download it as a WAV file. It runs entirely in the browser as a static site on GitHub Pages.
 
 **Site:** https://djshellshoxxx.github.io/webphreak/
